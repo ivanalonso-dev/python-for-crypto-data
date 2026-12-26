@@ -1,0 +1,6 @@
+print("Project:SOLANA ANALYTICS")
+print("------------------------")
+print("Asset: Solana")
+print("Symbol:SOL")
+print("Price:70 USD")
+print("Category:High-Perfomance Blockchain")
